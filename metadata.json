@@ -1,0 +1,6 @@
+{
+  "name": "ColorLab — The Art of JavaScript",
+  "description": "An interactive JavaScript showcase exploring DOM manipulation, time-based conditional greetings, and decimal arithmetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
